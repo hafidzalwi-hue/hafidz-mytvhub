@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Hafidz.MYTV Hub",
+    "slug": "hafidz-mytv-hub",
+    "version": "1.0.0",
+    "icon": "./assets/logo/logo.png",
+    "android": {
+      "package": "hafidz.mytvhub",
+      "permissions": [
+        "INTERNET"
+      ]
+    }
+  }
+}
